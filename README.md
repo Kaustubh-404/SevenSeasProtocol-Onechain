@@ -463,7 +463,7 @@ move test
 
 ## 🔗 Links
 
-- **Live Demo**: [seven-seas-protocol.vercel.app](https://seven-seas-protocol.vercel.app)  
+- **Live Demo**: [seven-seas-protocol.vercel.app](https://seven-seas-protocol-onechain.vercel.app/)  
 - **Hackathon**: [OneHack 3.0 – AI & GameFi Edition](https://onehackathon.com/)[web:2]  
 - **OneChain Ecosystem / Links**: [https://linktr.ee/onechainlabs](https://linktr.ee/onechainlabs)[web:2][web:28]
 
