@@ -1,0 +1,10 @@
+[package]
+name = "seven_seas_protocol"
+version = "0.0.1"
+edition = "2024.beta"
+
+[dependencies]
+One = { git = "https://github.com/one-chain-labs/onechain.git", subdir = "crates/sui-framework/packages/one-framework", rev = "v1.0.1" }
+
+[addresses]
+seven_seas = "0x0"
